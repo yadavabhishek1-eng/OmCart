@@ -25,7 +25,7 @@ const loginUser = async (req, res) => {
             return res.json({ success: false, message: "User doesn't exist" });
         }
         const isMatch = await bcrypt.compare(password, user.password);
-        console.log("hello");
+        
         if (isMatch) {
 
 
